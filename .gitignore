@@ -1,0 +1,18 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.moonstride/
+*.log
+target/
+
+# publish-safe additions
+.env
+.env.*
+!.env.example
+*.log
+secrets/
+*.key
+*.pem
+.DS_Store
+Thumbs.db
